@@ -1,0 +1,41 @@
+# 操作系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+
+# 编辑器文件
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Python文件
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# 虚拟环境
+venv/
+env/
+.env
+.env.local
+
+# 日志文件
+*.log
+logs/
+
+# 测试文件
+.pytest_cache/
+.coverage
+
+# 构建产物
+dist/
+build/
+*.egg-info/
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
